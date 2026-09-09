@@ -1,16 +1,116 @@
-# React + Vite
+# 💼 Aqib Baig — Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive personal portfolio website built with **React and Vite** to showcase my skills, projects, and development journey.
 
-Currently, two official plugins are available:
+## 🌟 About the Project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This portfolio website represents my work as a developer and provides a simple way to explore my skills and projects.
 
-## React Compiler
+The website includes information about me, my technical skills, development projects, and ways to connect with me.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+- 🏠 Modern Home section
+- 👨‍💻 About Me section
+- 🛠️ Skills showcase
+- 📂 Projects section
+- 🔗 Project repository links
+- 📱 Responsive design
+- 🎨 Modern user interface
+- ⚡ Fast development and build setup with Vite
+- 📫 Contact and social links
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Technologies Used
+
+- React
+- JavaScript
+- HTML
+- CSS
+- Vite
+- Git
+- GitHub
+
+## 📂 Project Structure
+
+```text
+aqib-portfolio/
+│
+├── public/
+├── src/
+│   ├── assets/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+│
+├── index.html
+├── package.json
+├── package-lock.json
+└── README.md
+```
+
+## ⚙️ Installation
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Aqib769/aqib-portfolio.git
+```
+
+### 2. Open the project folder
+
+```bash
+cd aqib-portfolio
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in the terminal to view the portfolio.
+
+## 📂 Featured Projects
+
+Some of the projects showcased in my portfolio include:
+
+### 📱 Smartphone Addiction Classification
+
+Machine learning project for analyzing smartphone usage patterns.
+
+### 📚 Library Management System
+
+Python, Tkinter, and SQLite-based desktop library management application.
+
+### 🛡️ Python Virus Blocker
+
+Python-based educational security application with file scanning and monitoring features.
+
+## 🎯 Purpose
+
+This portfolio was created to:
+
+- Showcase my development projects
+- Present my technical skills
+- Practice React and modern frontend development
+- Build my professional developer presence
+- Share my work with recruiters and collaborators
+
+## 🔗 Connect With Me
+
+**GitHub:** [@Aqib769](https://github.com/Aqib769)
+
+## 👨‍💻 Author
+
+**Aqib Baig**
+
+---
+
+⭐ Thanks for visiting my portfolio repository!
